@@ -1,6 +1,6 @@
 # AimStrike
 
-<video src="https://github.com/user-attachments/assets/720782b3-1787-4870-a609-5343200a0e06"></video>
+[![Minecraft cheat AimStrike](https://img.youtube.com/vi/6Tgi1fb4jks/maxresdefault.jpg)](https://youtu.be/6Tgi1fb4jks)
 
 # What is it?
 
